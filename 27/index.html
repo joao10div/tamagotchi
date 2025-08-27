@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Tamagotchi Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="tamagotchi-container">
+        <h1>Meu Tamagotchi Virtual</h1>
+        
+        <div class="tamagotchi-display">
+            <span id="pet-mood" class="pet-mood">😊</span>
+            <span id="pet-image" class="pet-image">🐶</span>
+            <span id="pet-accessory" class="pet-accessory"></span>
+            <span id="pet-name" class="pet-name">Filhote</span>
+        </div>
+
+        <div class="status-panel">
+            <div class="status-item">
+                <span class="status-icon">🍔</span>
+                <span id="status-hunger">Fome: 100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">😊</span>
+                <span id="status-happiness">Felicidade: 100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">⚡</span>
+                <span id="status-energy">Energia: 100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🧼</span>
+                <span id="status-cleanliness">Higiene: 100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🎂</span>
+                <span id="status-age">Idade: 0 dias</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">❤️</span>
+                <span id="status-health">Saúde: 100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🏅</span>
+                <span id="status-level">Nível: 1</span>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="action-feed" class="action-button">🍔 Alimentar</button>
+            <button id="action-play" class="action-button">⚽ Brincar</button>
+            <button id="action-sleep" class="action-button">😴 Dormir</button>
+            <button id="action-clean" class="action-button">🧼 Limpar</button>
+            <button id="action-walk" class="action-button">🐕 Passear</button>
+            <button id="action-medicate" class="action-button">💊 Medicar</button>
+            <button id="action-pet" class="action-button">🤗 Acariciar</button>
+            <button id="action-train" class="action-button">🏆 Treinar</button>
+            <button id="action-trick" class="action-button">🎉 Truque</button>
+        </div>
+
+        <div class="game-controls">
+            <button id="save-game-btn" class="game-button">Salvar Jogo</button>
+            <button id="load-game-btn" class="game-button">Carregar Jogo</button>
+            <button id="reset-game-btn" class="game-button danger">Reiniciar Jogo</button>
+            <button id="share-progress" class="game-button">📤 Compartilhar</button>
+        </div>
+
+        <div class="achievement-panel">
+            <h3>Conquistas</h3>
+            <div id="achievement-list"></div>
+        </div>
+
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
